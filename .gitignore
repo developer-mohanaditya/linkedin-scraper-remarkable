@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Puppeteer cache or local Chromium builds
+.cache/
+.puppeteer/
+local-chromium/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment configs / secrets
+.env
